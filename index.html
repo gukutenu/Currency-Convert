@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>貨幣轉換器</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="gradient-bg min-h-screen">
+  <div class="p-4 md:p-8">
+    <div class="max-w-2xl mx-auto">
+      <h1 class="text-4xl font-bold text-center mb-6">貨幣轉換器</h1>
+
+      <div class="bg-white rounded-2xl shadow-xl p-6">
+        <input id="amount" type="number" value="100"
+          class="w-full mb-4 px-4 py-3 border-2 rounded-xl" />
+
+        <div class="grid grid-cols-2 gap-4 mb-4">
+          <select id="fromCurrency" class="px-3 py-2 border-2 rounded-xl">
+            <option value="USD">USD</option>
+            <option value="TWD">TWD</option>
+            <option value="JPY">JPY</option>
+            <option value="EUR">EUR</option>
+          </select>
+          <select id="toCurrency" class="px-3 py-2 border-2 rounded-xl">
+            <option value="TWD">TWD</option>
+            <option value="USD">USD</option>
+            <option value="JPY">JPY</option>
+            <option value="EUR">EUR</option>
+          </select>
+        </div>
+
+        <button id="convertBtn"
+          class="w-full bg-indigo-600 text-white py-3 rounded-xl">
+          立即轉換
+        </button>
+
+        <div id="resultBox" class="mt-4 hidden">
+          <div id="resultAmount" class="text-2xl font-bold text-indigo-600"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
